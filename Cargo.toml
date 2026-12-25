@@ -1,0 +1,18 @@
+[package]
+name = "orca-sync-protocol"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.95"
+description = "Shared pure-Rust wire DTOs, settings allowlist/secret guard, and zero-knowledge E2EE vault crypto for ORCA Sync"
+license = "MIT"
+repository = "https://github.com/wignn/orca-sync-protocol"
+
+[dependencies]
+aws-lc-rs = { version = "1", features = ["prebuilt-nasm"] }
+base64 = "0.22"
+hex = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+subtle = "2.6"
+zeroize = "1.9"
